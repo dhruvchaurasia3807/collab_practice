@@ -1,0 +1,4 @@
+This is a simple calculator features
+1.add numbers
+2.sub numbers
+3.mul numbers
